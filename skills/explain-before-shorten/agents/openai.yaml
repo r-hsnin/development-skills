@@ -1,0 +1,3 @@
+interface:
+  display_name: "説明を考えてから短くする"
+  short_description: "説明文を、口頭で説明する形に組み立ててから、意味を保って短くする"

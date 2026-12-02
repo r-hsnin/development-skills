@@ -1,0 +1,3 @@
+interface:
+  display_name: "状態の移り変わりを確かめる"
+  short_description: "状態の移り変わりを図や表にし、守るべき条件への違反を確かめる"

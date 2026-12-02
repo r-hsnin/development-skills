@@ -1,0 +1,3 @@
+interface:
+  display_name: "テストを先に書く開発"
+  short_description: "失敗するテストを先に書き、通る最小の実装を書く開発の進め方"

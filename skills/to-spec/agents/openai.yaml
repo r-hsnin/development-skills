@@ -1,0 +1,3 @@
+interface:
+  display_name: "話し合った内容を仕様にまとめる"
+  short_description: "話し合って決まった内容を、聞き取りなしに仕様の形にまとめる"

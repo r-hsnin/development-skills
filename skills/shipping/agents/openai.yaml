@@ -1,0 +1,3 @@
+interface:
+  display_name: "確認済みの変更を取り込む"
+  short_description: "確認が済んだ変更を、順に取り込む判断と実施の進め方"

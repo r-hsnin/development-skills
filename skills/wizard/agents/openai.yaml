@@ -1,0 +1,5 @@
+interface:
+  display_name: "人にしかできない設定作業を段階で案内する"
+  short_description: "人にしかできない設定作業を段階に分け、秘密情報を守って案内する"
+policy:
+  allow_implicit_invocation: false

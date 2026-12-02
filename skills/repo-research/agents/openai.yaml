@@ -1,0 +1,3 @@
+interface:
+  display_name: "リポジトリの中の問いを調べる"
+  short_description: "リポジトリの中の問いを一次資料だけで調べ、結果をファイルに残す"

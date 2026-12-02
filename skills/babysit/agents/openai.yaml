@@ -1,0 +1,3 @@
+interface:
+  display_name: "進行中の PR を見守る"
+  short_description: "進行中の PR を見守り、マージできる状態に近づける進め方"

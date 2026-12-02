@@ -1,0 +1,3 @@
+interface:
+  display_name: "変更のレビュー（決まりと仕様の2つで見る）"
+  short_description: "変更を、決まりに合うかと仕様に合うかの2つで分けてレビューする"

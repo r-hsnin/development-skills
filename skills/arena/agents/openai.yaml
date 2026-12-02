@@ -1,0 +1,3 @@
+interface:
+  display_name: "候補を競わせて選ぶ"
+  short_description: "複数の候補を並行して作り、基準に沿って比べて1つにまとめる"

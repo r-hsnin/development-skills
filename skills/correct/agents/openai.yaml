@@ -1,0 +1,3 @@
+interface:
+  display_name: "繰り返す誤りを仕組みで防ぐ"
+  short_description: "繰り返される誤りを種類に分け、仕組みで再発を防ぐ進め方"

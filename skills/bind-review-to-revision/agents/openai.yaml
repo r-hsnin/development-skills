@@ -1,0 +1,3 @@
+interface:
+  display_name: "確認した版に結果を結び付ける"
+  short_description: "レビューや検証の結果を、実際に確認した版に結び付けて記録する"

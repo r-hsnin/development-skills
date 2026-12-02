@@ -1,0 +1,5 @@
+interface:
+  display_name: "全体方針と原則の対応表"
+  short_description: "全体方針9つと、各原則がどのスキルに埋め込まれているかの対応表"
+policy:
+  allow_implicit_invocation: false

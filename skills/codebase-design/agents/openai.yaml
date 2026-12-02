@@ -1,0 +1,3 @@
+interface:
+  display_name: "モジュールの設計（小さい入口に多くの動き）"
+  short_description: "小さい入口に多くの動きを持たせる、モジュール設計の言葉と原則"

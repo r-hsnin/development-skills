@@ -1,0 +1,3 @@
+interface:
+  display_name: "決めごとを質問で詰める"
+  short_description: "前提がそろった質問を1回にまとめ、推奨を付けて決めごとを詰める"

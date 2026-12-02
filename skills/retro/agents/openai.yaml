@@ -1,0 +1,3 @@
+interface:
+  display_name: "終わった仕事の振り返り"
+  short_description: "終わった仕事を観点に沿って振り返り、環境の直しどころを拾い出す"
