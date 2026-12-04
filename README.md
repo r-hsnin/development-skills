@@ -77,7 +77,7 @@
 
 ## 形式
 
-Agent Skills の形式です。各スキルは `SKILL.md`（必須）と、任意の `references/`、`agents/openai.yaml` で構成します。
+Agent Skills の形式です。各スキルは `SKILL.md`（必須）と、任意の `references/`、`scripts/`、`agents/openai.yaml` で構成します。
 
 ## 参考にしたもの
 
