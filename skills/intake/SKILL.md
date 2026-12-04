@@ -1,13 +1,13 @@
 ---
 name: intake
-description: 仕事を受け取ったときに、進め方を判定して、合うスキルへ案内するときに使う。完了条件、作業範囲、確かめ方、操作の権限の4つを判定し、進め方が競合する場合は裁きの表で決める。必須の経路ではなく、個別のスキルが直接選ばれていれば、そちらを優先する。
+description: 仕事を受け取ったときに、進め方を判定して、合うスキルへ案内するときに使う。完了条件、作業範囲、確かめ方、操作の権限の4つを判定し、進め方が競合する場合は、本文の「進め方が競合したときの決め方」の表で決める。必須の経路ではなく、個別のスキルが直接選ばれていれば、そちらを優先する。
 ---
 
 # intake
 
 仕事の受け付けで判定し、候補へ案内する。手順そのものは持たず、判定と案内だけを行う。
 
-## 使う条件
+## 使う場合
 
 - 仕事の進め方がまだ決まっていなくて、どの手順で進めるか迷うとき
 - 複数のスキルが当てはまりそうで、進め方が競合するとき
@@ -21,7 +21,7 @@ description: 仕事を受け取ったときに、進め方を判定して、合�
 3. 影響と確かめ方: 既存のテストや再現の仕組みで確かめられるなら、それを使う。確かめられない具体的な失敗があるときだけ、検証の手順を足す。
 4. 操作の権限: 変更の大小ではなく、操作の種類で決まる。適用される指示と付与済みの権限を確認し、承認が必要な操作の前で止まる。許可済みの独立した作業は続ける。委任先にも同じ範囲を渡す。
 
-## 裁きの表
+## 進め方が競合したときの決め方
 
 進め方が競合したら、この表で決める。表に無い競合は、承認の場所、成果物を書く担当、完了条件がどれだけ変わるかで判断する。
 
@@ -37,11 +37,11 @@ description: 仕事を受け取ったときに、進め方を判定して、合�
 
 ## 全体図への案内
 
-区画は9つある。選び方（このスキル）、調べる（repo-research、how、why）、決める（grilling、grill-with-docs、sharpen、to-questionnaire）、仕様と切り分け（to-spec、to-tickets、figure-it-out）、設計（codebase-design、domain-modeling、statechart、arena、prototype）、作る（tdd、wizard）、確かめる（diagnosing-bugs、code-review、interrogate、grounded-claims、bind-review-to-revision、babysit、shipping）、文章を整える（explain-before-shorten）、記録・学習・運用（retro、correct）。
+区画は9つある。選び方（このスキル）、調べる（repo-research、how、why）、決める（grilling、grill-with-docs、sharpen、to-questionnaire）、仕様と切り分け（to-spec、to-tickets、figure-it-out）、設計（codebase-design、domain-modeling、statechart、arena、prototype）、作る（tdd、wizard）、確かめる（diagnosing-bugs、code-review、interrogate、grounded-claims、bind-review-to-revision、babysit、shipping）、文章を整える（explain-before-shorten）、記録・学習・運用（retro、correct、no-prose）。
 
 全体方針と、各原則がどのスキルに埋め込まれているかの対応表は principles にある（自動では選ばれない。判断の軸が必要なときに開く）。
 
-## 見送る条件と例外
+## 使わない場合
 
 - 個別のスキルが直接選ばれているときは、このスキルを通さずに進める。
 - 小さい仕事（1つの修正と確認で終わるもの）では、判定は権限の確認だけで済ませる。

@@ -1,0 +1,5 @@
+interface:
+  display_name: "文章を監査し、機械で守れる決まりに変える"
+  short_description: "エージェント向けの文章を監査し、守れる決まりはチェックに変え、残りは比べて削る"
+policy:
+  allow_implicit_invocation: false
