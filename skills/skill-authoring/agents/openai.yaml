@@ -1,0 +1,3 @@
+interface:
+  display_name: "スキルの作成と改訂"
+  short_description: "エージェント向けスキルの作成・改訂と動作確認を手伝う"
