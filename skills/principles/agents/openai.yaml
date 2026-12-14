@@ -1,5 +1,5 @@
 interface:
-  display_name: "全体方針と原則の対応表"
-  short_description: "全体方針9つと、各原則がどのスキルに埋め込まれているかの対応表"
+  display_name: "開発作業の9原則と場面ごとの判断"
+  short_description: "方針が競合するときや操作の権限に迷うときに、9原則から何を優先するかを確かめる"
 policy:
   allow_implicit_invocation: false
