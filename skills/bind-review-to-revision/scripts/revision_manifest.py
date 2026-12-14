@@ -8,7 +8,7 @@
 
 compare は、追加・削除・変更されたファイルを列挙し、
 一致すれば exit 0、差があれば exit 1、記録が読めなければ exit 2 を返す。
-.git の中身は対象にしない。
+.git の中身は対象にしない。シンボリックリンクがあれば場所を示して exit 2 で止める。
 """
 import hashlib
 import json
@@ -20,8 +20,14 @@ def iter_files(root, exclude=None):
     def onerror(err):
         raise err
 
+    if os.path.islink(root):
+        raise OSError(f"シンボリックリンクを照合できません: {root}")
     for dirpath, dirnames, filenames in os.walk(root, onerror=onerror):
         dirnames[:] = [d for d in dirnames if d != ".git"]
+        for name in dirnames + filenames:
+            path = os.path.join(dirpath, name)
+            if os.path.islink(path):
+                raise OSError(f"シンボリックリンクを照合できません: {path}")
         for name in sorted(filenames):
             path = os.path.join(dirpath, name)
             if exclude is not None and os.path.realpath(path) == exclude:

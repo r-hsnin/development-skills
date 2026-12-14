@@ -1,3 +1,3 @@
 interface:
-  display_name: "変更のレビュー（決まりと仕様の2つで見る）"
-  short_description: "変更を、決まりに合うかと仕様に合うかの2つで分けてレビューする"
+  display_name: "変更と設計案の確認"
+  short_description: "差分全体を決まりと仕様で確認するか、指定された懸念だけを再現する"
